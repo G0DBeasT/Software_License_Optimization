@@ -1,0 +1,12 @@
+dash
+dash-bootstrap-components
+pandas
+plotly
+numpy
+python-dotenv
+SQLAlchemy
+mysql-connector-python
+scikit-learn
+prophet
+dash-ag-grid
+dash-auth
